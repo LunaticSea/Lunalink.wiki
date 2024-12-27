@@ -1,11 +1,14 @@
 The heart of Lunalink. Manage all package action
 
-*Instances of this class should not be constructed by users.*
+## Constructor
+
+### Lunalink()
 
 ## Properties
 
 | Name | Type | Description |
 |-|-|-|
+| default_options | [[LunalinkConfig]] | the default configurations |
 | drivers | AbstractDriver | All avaliable lunalink drivers |
 | id | string | Bot id |
 | library | AbstractLibrary | Discord library connector |
@@ -24,7 +27,7 @@ The heart of Lunalink. Manage all package action
 
 | Parameter | Type |
 |-|-|
-| options | table |
+| options | [[LunalinkOptions]] |
 
 
 
