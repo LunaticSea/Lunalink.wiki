@@ -214,7 +214,7 @@ Destroy a specific player.
 
 Search a specific track.
 
-**Returns:** nil
+**Returns:** [[SearchResult]]
 
 ----
 
