@@ -1,4 +1,4 @@
-The heart of Lunalink. Manage all package action
+This class is for set, clear and managing filter
 
 ## Constructor
 
@@ -72,7 +72,7 @@ Set tremolo options
 
 | Parameter | Type |
 |-|-|
-| equalizer | array with { band = number, gain = number } |
+| equalizer | Table<{ band = number, gain = number }> |
 
 Set equalizer in filter
 

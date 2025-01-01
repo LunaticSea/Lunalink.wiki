@@ -46,7 +46,7 @@ Get all current nodes
 
 | Parameter | Type |
 |-|-|
-| custom_node_array | array of [[Node]] |
+| custom_node_array | Table<[[Node]]> |
 
 Get a least used node.
 
