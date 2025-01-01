@@ -4,6 +4,12 @@ The heart of Lunalink. Manage all package action
 
 ### AudioFilter()
 
+## Properties
+
+| Name | Type | Description |
+|-|-|-|
+| player | Player | A player class |
+
 ## Methods
 
 ### __init(player)

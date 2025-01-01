@@ -6,6 +6,23 @@ The heart of Lunalink. Manage all package action
 
 ### Core()
 
+## Properties
+
+| Name | Type | Description |
+|-|-|-|
+| default_options | [[LunalinkConfig]] | the default configurations |
+| drivers | [[AbstractDriver]] | All avaliable lunalink drivers |
+| id | string | Bot id |
+| library | [[AbstractLibrary]] | Discord library connector |
+| nodes | [[NodeManager]] | Lavalink server that has been configured |
+| options | [[LunalinkOptions]] | Lunalink options, see get:default_options |
+| players | [[PlayerManager]] | All currently running players |
+| plugins | [[Cache]] | All plugins (include resolver plugins) |
+| searchEngine | [[Cache]] | All search engines |
+| searchPlugins | [[Cache]] | All search plugins (resolver plugins) |
+| shardCount | number | The current bott's shard count |
+| voices | [[Cache]] | All voice handler currently |
+
 ## Methods Inherited From [[Emitter]]
 
 ### emit(name, ...)
@@ -168,7 +185,7 @@ Initial function for Lunalink
 
 | Parameter | Type |
 |-|-|
-| options | VoiceChannelOptions |
+| options | [[VoiceChannelOptions]] |
 
 Create a new player.
 
