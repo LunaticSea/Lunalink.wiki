@@ -37,7 +37,7 @@ The lunalink track queue handler class
 
 | Parameter | Type |
 |-|-|
-| track | Track |
+| track | [[Track]] |
 
 Add track(s) to the queue
 
