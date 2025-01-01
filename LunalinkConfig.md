@@ -1,6 +1,6 @@
 Some lunalink additional config option
 
-*Instances of this class should not be constructed by users.*
+*This is a properties table, not class!*
 
 ## Properties
 

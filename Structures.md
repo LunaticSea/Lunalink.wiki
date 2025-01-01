@@ -1,6 +1,6 @@
 The structures options interface for custom class/structures
 
-*Instances of this class should not be constructed by users.*
+*This is a properties table, not class!*
 
 ## Properties
 
