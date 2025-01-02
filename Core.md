@@ -191,7 +191,7 @@ Initial function for Lunalink
 
 Create a new player.
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 

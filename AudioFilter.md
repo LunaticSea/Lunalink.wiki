@@ -8,7 +8,7 @@ This class is for set, clear and managing filter
 
 | Name | Type | Description |
 |-|-|-|
-| player | Player | A player class |
+| player | [[Player]] | A player class |
 
 ## Methods
 
@@ -16,7 +16,7 @@ This class is for set, clear and managing filter
 
 | Parameter | Type |
 |-|-|
-| player | Player |
+| player | [[Player]] |
 
 Initial function for AudioFilter
 
@@ -28,7 +28,7 @@ Initial function for AudioFilter
 
 Clear all filter that avaliable.
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -40,7 +40,7 @@ Clear all filter that avaliable.
 
 Create a new player.
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -52,7 +52,7 @@ Create a new player.
 
 Set channelMix options
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -64,7 +64,7 @@ Set channelMix options
 
 Set tremolo options
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -76,7 +76,7 @@ Set tremolo options
 
 Set equalizer in filter
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -88,7 +88,7 @@ Set equalizer in filter
 
 Set karaoke filter with extended options
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -100,7 +100,7 @@ Set karaoke filter with extended options
 
 Set lowPass options
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -112,7 +112,7 @@ Set lowPass options
 
 Set rotation options
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -124,7 +124,7 @@ Set rotation options
 
 Set timescale options
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -136,7 +136,7 @@ Set timescale options
 
 Set tremolo options
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -148,7 +148,7 @@ Set tremolo options
 
 Set vibrato options
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 
@@ -160,7 +160,7 @@ Set vibrato options
 
 Set filter volume (not global)
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 

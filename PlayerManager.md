@@ -30,7 +30,7 @@ The main class for handling lavalink players
 
 Create a player
 
-**Returns:** Player
+**Returns:** [[Player]]
 
 ----
 

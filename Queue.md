@@ -13,7 +13,7 @@ A class for managing track queue
 | isEmpty | boolean | Check if the queue is empty or not |
 | list | 'Table<[[Track]]>' | Current playing tracks |
 | lunalink | [[Core]] | Manager class |
-| player | Player | A player class |
+| player | [[Player]] | A player class |
 | previous | 'Table<[[Track]]>' | Previous playing tracks |
 | size | number | Get the size of queue |
 | totalSize | number | Get the size of queue including current |
@@ -25,7 +25,7 @@ A class for managing track queue
 | Parameter | Type |
 |-|-|
 | lunalink | [[Core]] |
-| player | Player |
+| player | [[Player]] |
 
 The lunalink track queue handler class
 
