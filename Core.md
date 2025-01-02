@@ -1,6 +1,8 @@
 #### *extends [[Emitter]]*
 
 The heart of Lunalink. Manage all package action
+Read [[Events]] to know more about event system
+Read [[Enumerations]] to know which enum are used for this project
 
 ## Constructor
 
