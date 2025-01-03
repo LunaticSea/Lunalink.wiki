@@ -54,7 +54,15 @@ Initial function for Player class
 
 Reset all data to default
 
-**Returns:** 
+**Returns:** nil
+
+----
+
+### destroy()
+
+Destroy the player
+
+**Returns:** nil
 
 ----
 
@@ -124,6 +132,14 @@ Seek to another position in track
 Send custom player update data to lavalink server
 
 **Returns:** [[Player]]
+
+----
+
+### sendServerUpdate()
+
+Sends server update to lavalink
+
+**Returns:** nil
 
 ----
 
