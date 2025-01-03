@@ -82,6 +82,19 @@ Pause the track
 
 ----
 
+### play(track, options)
+
+| Parameter | Type |
+|-|-|
+| track | [[Track]] |
+| options | [[PlayOptions]] |
+
+Play a track
+
+**Returns:** [[Player]]
+
+----
+
 ### previous()
 
 Play the previous track
