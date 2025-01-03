@@ -18,6 +18,14 @@ Initial class for WebSocket class
 
 ----
 
+### cleanEvents()
+
+Clean all events
+
+**Returns:** nil
+
+----
+
 ### close(code, reason)
 
 | Parameter | Type |

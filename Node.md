@@ -51,6 +51,14 @@ Connect this lavalink server
 
 ----
 
+### disconnect()
+
+Disconnect this lavalink server
+
+**Returns:** nil
+
+----
+
 ### reconnect(noClean)
 
 | Parameter | Type |

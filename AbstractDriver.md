@@ -17,3 +17,37 @@ The interface class to make a custom driver for audio node
 | sessionId | string | Session id is for restoreing previous state when lost connection |
 | wsUrl | string | Websocket url |
 
+## Methods
+
+### connect()
+
+A function to connect to current node
+
+**Returns:** nil
+
+----
+
+### requester()
+
+A http requester for REST api
+
+**Returns:** nil
+
+----
+
+### updateSession()
+
+A function to update a new session
+
+**Returns:** nil
+
+----
+
+### wsClose()
+
+A function to close connection to current node
+
+**Returns:** nil
+
+----
+

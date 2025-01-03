@@ -190,6 +190,14 @@ Connect from the voice channel
 
 ----
 
+### disconnect()
+
+Disconnect from the voice channel
+
+**Returns:** nil
+
+----
+
 ### sendDiscord(data)
 
 | Parameter | Type |
@@ -199,6 +207,14 @@ Connect from the voice channel
 Send data to Discord
 
 **Returns:** 
+
+----
+
+### sendVoiceUpdate()
+
+Send voice data to discord
+
+**Returns:** nil
 
 ----
 
