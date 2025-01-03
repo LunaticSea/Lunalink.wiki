@@ -116,7 +116,7 @@ Resume the track
 | Parameter | Type |
 |-|-|
 | query | string |
-| options | SearchOptions |
+| options | [[SearchOptions]] |
 
 Search track directly from player
 

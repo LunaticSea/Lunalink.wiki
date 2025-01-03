@@ -69,7 +69,7 @@ directSearchChecker function for checking if query have direct search param.
 | Parameter | Type |
 |-|-|
 | query | string |
-| options | SearchOptions |
+| options | [[SearchOptions]] |
 
 searchDirect function for source plugin search directly without fallback.
 This will avoid overlaps in search function

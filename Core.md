@@ -212,7 +212,7 @@ Destroy a specific player.
 | Parameter | Type |
 |-|-|
 | query | string |
-| options | SearchOptions |
+| options | [[SearchOptions]] |
 
 Search a specific track.
 
