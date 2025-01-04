@@ -8,7 +8,6 @@ A class for managing player action.
 
 | Name | Type | Description |
 |-|-|-|
-| _sudoDestroy | [[Core]] | Main manager class |
 | data | [[Cache]] | The temporary database of player, u can set any thing here and us like Map class! |
 | deaf | boolean | Whether the player is deafened or not |
 | filter | [[AudioFilter]] | Filter class to set, clear get the current filter data |
