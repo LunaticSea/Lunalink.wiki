@@ -1,3 +1,5 @@
+# 🌒 Lunalink
+
 An advanced lavalink wrapper written in Lua. (Ported from rainlink and work in progress)
 
 # 🌟 Features
