@@ -6,7 +6,6 @@ Some lunalink additional config option
 
 | Name | Type | Description |
 |-|-|-|
-| additionalDriver | table | Additional custom driver for rainlink (no need 'new' keyword when add). Example: `additionalDriver: Lavalink4` |
 | defaultSearchEngine | string | The default search engine like default search from youtube, spotify,... |
 | defaultVolume | number | The default volume when create a player |
 | nodeResolver | function | Node Resolver to use if you want to customize it `function (nodes) end` |

@@ -6,6 +6,7 @@ Lunalink config interface
 
 | Name | Type | Description |
 |-|-|-|
+| additionalDriver | table | Additional custom driver for rainlink (no need 'new' keyword when add). Example: `additionalDriver: Lavalink4` |
 | config | [[LunalinkConfig]] | Lunalink config options |
 | library | [[AbstractLibrary]] | The discord library for using voice manager, example: discordjs, erisjs |
 | nodes | [[LunalinkNodeOptions]] | The lavalink server credentials array |
